@@ -1,0 +1,46 @@
+@font-face {
+	font-family: generateblocks;
+	src: url(http://localhost:10003/wp-content/plugins/generateblocks/assets/fonts/generateblocks.eot);
+	src:
+		url(http://localhost:10003/wp-content/plugins/generateblocks/assets/fonts/generateblocks.eot#iefix) format("embedded-opentype"),
+		url(http://localhost:10003/wp-content/plugins/generateblocks/assets/fonts/generateblocks.ttf) format("truetype"),
+		url(http://localhost:10003/wp-content/plugins/generateblocks/assets/fonts/generateblocks.woff) format("woff"),
+		url(http://localhost:10003/wp-content/plugins/generateblocks/assets/fonts/generateblocks.svg) format("svg");
+	font-weight: 400;
+	font-style: normal;
+	font-display: block;
+}
+
+@font-face {
+	font-family: generatepress-admin;
+	src: url(http://localhost:10003/wp-content/plugins/generateblocks/assets/fonts/generatepress-admin.woff2) format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: block;
+}
+
+/* Share Dashicons' generic icon code point for a failed-font fallback. */
+/* stylelint-disable-next-line selector-id-pattern -- Core-owned IDs. */
+body #adminmenu #toplevel_page_generateblocks.menu-top div.wp-menu-image::before {
+	content: "\f111";
+	background-color: transparent;
+	-webkit-mask-image: none;
+	mask-image: none;
+	font-family: generatepress-admin, dashicons, sans-serif;
+	font-size: 18px;
+	line-height: 20px;
+	margin-top: 0;
+}
+
+/* stylelint-disable-next-line selector-id-pattern -- Core-owned IDs. */
+#adminmenu #toplevel_page_generateblocks a[href="admin.php?page=generateblocks-upgrade"] {
+	font-weight: 600;
+	background-color: #0171d5;
+	color: #fff;
+	margin: 3px 10px 0;
+	display: block;
+	text-align: center;
+	border-radius: 3px;
+	transition: all 0.3s;
+	box-shadow: 0 0 0;
+}

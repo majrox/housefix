@@ -1,0 +1,8 @@
+@font-face {
+  font-family: 'dotsfont';
+  src: url('http://localhost:10003/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.eot');
+  src: url('http://localhost:10003/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.eot#iefix') format('embedded-opentype'),
+       url('http://localhost:10003/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.woff') format('woff'),
+       url('http://localhost:10003/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.ttf') format('truetype'),
+       url('http://localhost:10003/wp-content/plugins/duplicator-pro/installer/dup-installer/assets/fonts/dots/dotsfont.svg#dotsfontregular') format('svg');
+}
